@@ -1,4 +1,4 @@
-## RoofSupport for version 1.5
+## RoofSupport for version 1.7
 
 This is an open source mod for the game RimWorld. With the vanilla game, you have to use large walls to support roof tiles. Now you can build roof supports that no longer block the tile nor provide cover.
 Use this mod to create vast storage bunkers, or patios around your structures.
@@ -23,6 +23,7 @@ Boot up the game and enable the mod with the game's mod manager.
 
 ## Authors
 * **MatchSG**
+* **Makari Aeron** (1.6/1.7 code copying update only)
 
 ## Credits
 * **Nommy**
